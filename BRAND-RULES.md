@@ -3,7 +3,7 @@
 
 # BB-BRAND-001 — Mandatory brand signatures
 
-Revision 1.3.0 · Effective 2026-12-08 · Owner: BAREBONES PROJECTS®, BAREMARK®, ALT MULTIVERSE®, JUSTIN LEVESQUE-WELSCH, KAYLA OAKLEY
+Revision 1.4.0 · Effective 2026-12-08 · Owner: BAREBONES PROJECTS®, BAREMARK®, ALT MULTIVERSE®, JUSTIN LEVESQUE-WELSCH, KAYLA OAKLEY
 
 1. Use exact values in `brand.json`. The registered mark follows PROJECTS. The current tagline supersedes prior slogans.
 2. Apply to first-party artwork, Markdown headers and footers, source headers, UI credits, releases and project deliverables. Preserve document titles and existing content.
