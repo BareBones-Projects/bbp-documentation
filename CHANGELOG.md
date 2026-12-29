@@ -3,6 +3,10 @@
 
 # Changelog
 
+## v1.3.0
+
+- Added new creator format.
+
 ## v1.2.1 — 2026-12-10
 
 - Added a complete product-showcase README with all 16 animated headers, static alternatives, both footer variants, 18 social states, integration guides and BareMedia roadmap.
@@ -25,4 +29,4 @@
 **BAREBONES PROJECTS®**  
 `CULTURE BY CONCEPT`
 
-© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+2005-2027 © [BAREBONES PROJECTS®](https://barebones-projects.netlify.app/), AND CREATOR/OWNERS. ALL RIGHTS RESERVED. CLIENT/PARTNERS/COLLABORATORS AND THEIR LOGO/BRAND MARKS AND FETURED PROJECTS REMAIN THE PROPERTY OF THEIR RESPECTIVE OWNERS. SEE [CREATOR RIGHTS](docs/policy/OWNERS.md) FOR LIST OF CREATORS ON THIS PROJECT.
