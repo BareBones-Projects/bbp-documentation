@@ -1,7 +1,7 @@
 **BAREBONES PROJECTS®**  
 `CULTURE BY CONCEPT`
 
-# Universal footer v1.2.0
+# Universal footer v1.4.0
 
 Copy `assets/footers/` into your project, then append `FOOTER.md` to every root-level Markdown document. For a nested document, adjust `assets/` relative to that document. For reduced motion use `FOOTER-STATIC.md`. The files in `snippets/` are full starter templates intended to be copied into the repository root, not replacements for existing policy or license content. The existing v1.1 header artwork is unchanged.
 
@@ -22,4 +22,4 @@ Use `web/footer.css` and the footer markup in `web/footer.html`. Adjust image pa
 **BAREBONES PROJECTS®**  
 `CULTURE BY CONCEPT`
 
-© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+2005-2027 © [BAREBONES PROJECTS®](https://barebones-projects.netlify.app/), AND CREATOR/OWNERS. ALL RIGHTS RESERVED. CLIENT/PARTNERS/COLLABORATORS AND THEIR LOGO/BRAND MARKS AND FETURED PROJECTS REMAIN THE PROPERTY OF THEIR RESPECTIVE OWNERS. SEE [CREATOR RIGHTS](docs/policy/OWNERS.md) FOR LIST OF CREATORS ON THIS PROJECT.
