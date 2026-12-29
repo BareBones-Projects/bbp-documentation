@@ -5,7 +5,7 @@
 <h1 align="center">BAREBONES HEADER &amp; FOOTER KIT</h1>
 <p align="center"><strong>BAREBONES PROJECTS®</strong><br><code>CULTURE BY CONCEPT</code></p>
 <p align="center">One visual identity. Every repository. Minimal motion.</p>
-<p align="center"><code>SHOWCASE v1.2.1</code> · <code>ASSET KIT v1.2.0</code> · <code>BB-BRAND-001</code></p>
+<p align="center"><code>SHOWCASE v1.4.0</code> · <code>ASSET KIT v1.2.0</code> · <code>BB-BRAND-001</code></p>
 <p align="center"><a href="#animated-header-collection">Header gallery</a> · <a href="#universal-footer">Footer</a> · <a href="#social-link-collection">Socials</a> · <a href="#quick-start">Install</a> · <a href="#baremedia--next-generation">BareMedia</a></p>
 
 ---
@@ -167,7 +167,7 @@ Regeneration may change image hashes; review artwork and refresh the release man
 
 ## Release scope
 
-Showcase v1.2.1 adds this product catalogue and navigation on top of asset kit v1.2.0. Original images, generators, social configuration and brand tokens are preserved. Live GitHub rendering and external link destinations have not been tested; the web hover demo is a separate browser experience. No remote repositories were changed.
+Showcase v1.4.0 adds this product catalogue and navigation on top of asset kit v1.4.0. Original images, generators, social configuration and brand tokens are preserved. Live GitHub rendering and external link destinations have not been tested; the web hover demo is a separate browser experience. No remote repositories were changed.
 
 <!-- barebones-footer:start -->
 ---
