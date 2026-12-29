@@ -1,22 +1,18 @@
 **BAREBONES PROJECTS®**  
 `CULTURE BY CONCEPT`
 
-# BareBones Media API v0.1 — proposed architecture
+# BareBones Media API v1.4.0
 
-Status: proposal only, not deployed. Working name: BareMedia. Centralize visual identity and delivery, not every art-production operation. Keep GitHub images checked into each repository as an offline and reproducible fallback.
+For API reference to BareMark virifaction system. 
 
-## Proposed components
+## Components
 
 - GitHub central repository for brand tokens, design templates, social links, versioned renderer, tests and assets.
-- Cloudflare Worker as public read-only asset gateway and authenticated generation-request API.
-- R2 public-delivery bucket (access through Worker), separate private originals and draft assets. Use Cloudflare caching and immutable content/version URLs.
-- GitHub Actions or a dedicated Python renderer for deterministic typography, GIFs, PNGs, social cards and asset checks. Use Blender/Unreal rendering workers for their own jobs; do not attempt heavy rendering inside the HTTP gateway.
-- Cloudflare Images optional for resizing and web optimization of supported formats; test animated formats and retain original GIFs when needed. AI-assisted image generation/upscaling optional, with identity-preservation, review and approval gates. Do not automatically replace approved art.
 - BareMark optional integration: public proof records and hashes, isolated from private vault originals and secrets. Do not claim download or screenshot prevention.
 
-## Draft endpoints
+## Endpoints
 
-| Method | Path | Access / purpose |
+| Method | Path | Access / Purpose |
 |---|---|---|
 | GET | `/v1/brand` | Public tokens and approved identity |
 | GET | `/v1/socials` | Public approved social link manifest |
@@ -37,13 +33,12 @@ Render request fields: project slug, template ID, preset, source asset ID (not a
 
 ## Official references
 
-- https://developers.cloudflare.com/r2/get-started/workers-api/
-- https://developers.cloudflare.com/images/optimization/transformations/url/
-- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+Please review [BareMark API](https://www.changethis.com)
+or the [BareMark APP](https://www.changethis.com)
 
 ---
 
 **BAREBONES PROJECTS®**  
 `CULTURE BY CONCEPT`
 
-© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+2005-2027 © [BAREBONES PROJECTS®](https://barebones-projects.netlify.app/), AND CREATOR/OWNERS. ALL RIGHTS RESERVED. CLIENT/PARTNERS/COLLABORATORS AND THEIR LOGO/BRAND MARKS AND FETURED PROJECTS REMAIN THE PROPERTY OF THEIR RESPECTIVE OWNERS. SEE [CREATOR RIGHTS](docs/policy/OWNERS.md) FOR LIST OF CREATORS ON THIS PROJECT.
