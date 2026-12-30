@@ -7,7 +7,7 @@
 <!-- barebones-footer:start -->
 ---
 <p align="center">
-  <img src="assets/footers/FOOTER.gif" alt="BAREBONES PROJECTS® | CULTURE BY CONCEPT" width="1200">
+  <img src="assets/banners/footers/FOOTER.gif" alt="BAREBONES PROJECTS® | CULTURE BY CONCEPT" width="1200">
 </p>
 <p align="center">
   <a href="https://github.com/BareBones-Projects"><img src="assets/footers/social/github.png" width="126" alt="GITHUB"></a>
