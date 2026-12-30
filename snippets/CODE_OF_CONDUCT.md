@@ -15,5 +15,5 @@
 </p>
 <p align="center"><a href="https://github.com/BareBones-Projects/legal-page">Legal</a></p>
 
-© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+2005-2027 © [BAREBONES PROJECTS®](https://barebones-projects.netlify.app/), AND CREATOR/OWNERS. ALL RIGHTS RESERVED. CLIENT/PARTNERS/COLLABORATORS AND THEIR LOGO/BRAND MARKS AND FETURED PROJECTS REMAIN THE PROPERTY OF THEIR RESPECTIVE OWNERS. SEE [CREATOR RIGHTS](docs/policy/OWNERS.md) FOR LIST OF CREATORS ON THIS PROJECT.
 <!-- barebones-footer:end -->
